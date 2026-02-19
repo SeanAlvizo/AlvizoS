@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #222222;
+  padding: 1rem 2rem;
+}
+
+header .logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: inline-block;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 1rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a.active {
+  text-decoration: underline;
+}
+
+.hero, .about-hero, .services-hero, .contact-hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: #222222;
+  color: #fff;
+}
+
+.hero h1, .about-hero h1, .services-hero h1, .contact-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p, .about-hero p, .services-hero p, .contact-hero p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #f7f7f7;
+  color: #333;
+  padding: 0.6rem 1.5rem;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.btn:hover {
+  background: #cfcfcf;
+}
+
+section {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 5px;
+}
+
+section h2 {
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.cards, .features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card, .feature-card {
+  flex: 1 1 250px;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 20px;
+  background: #0d6efd;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #084298;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #f1f1f1;
+  margin-top: 2rem;
+}
